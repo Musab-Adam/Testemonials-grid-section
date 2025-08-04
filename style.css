@@ -1,0 +1,132 @@
+ body{
+            font-family:  'calibri';
+            font-size: 14px;
+            background-color: hsl(260, 100%, 95%);
+        }
+        .grid-container{
+            display: grid;
+            gap: 20px;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: repeat(15s, 1fr);
+            grid-template-areas: 
+            "item1 item1 item2 item5"
+            "item1 item1 item2 item5"
+            "item1 item1 item2 item5"
+            "item1 item1 item2 item5"
+            "item3 item4 item4 item5"
+            "item3 item4 item4 item5"
+            "item3 item4 item4 item5"
+            "item3 item4 item4 item5"
+            
+            ;
+            max-width: 1200px;
+            max-height: 800px;
+            margin: 2rem auto;
+        }
+        .grid-item{
+            border-radius: 1rem;
+            overflow: hidden;
+            background-color: white;
+            color: black;
+            
+        
+        }
+        .grid-img{
+            align-items: center;
+            margin: 0.7rem;
+            display: flex;
+            vertical-align: super;
+           
+        }
+        img{
+            border-radius: 50px;
+        }
+        .text{
+            align-items: center;
+            line-height: 0.1;
+            margin: 2px;
+
+            
+        }
+        .text p{
+            font-size: large;
+        }
+        span{
+            color:hsl(0, 0%, 81%);
+        }
+        .item1{
+            background-color: blueviolet;
+            color: white;
+            grid-area: item1;
+            padding:2rem;
+            box-shadow: 0 0px 5px rgb(0,0,0,0.3);
+        }
+        .item2{
+            background-color: hsl(217, 19%, 35%);
+            color: white;
+            grid-area: item2;
+            padding: 2rem;
+            box-shadow: 0 0px 5px rgb(0,0,0,0.3);
+        }
+        .item3{
+            background-color: white;
+            color: black;
+            grid-area: item3;
+            padding: 2rem;
+            box-shadow: 0 0px 5px rgb(0,0,0,0.3);
+        }
+        .item4{
+            background-color: black;
+            color: white;
+            grid-area: item4;
+            padding: 2rem;
+            box-shadow: 0 0px 5px rgb(0,0,0,0.3);
+        }
+        .item5{
+            background-color: white;
+            color: black;
+            grid-area: item5;
+            padding: 2rem;
+            box-shadow: 0 0px 3px rgb(0,0,0,0.5);
+        }
+       @media (max-width: 800px){
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'system-ui';
+        }
+        .grid-container{
+            grid-template-columns: 1fr;
+            grid-template-areas: 
+            'item1'
+            'item2'
+            'item3'
+            'item4'
+            'item5'
+            ;
+            max-width: 100%;
+            width: 90%;
+            margin-bottom: 4rem;
+        }
+        .grid-item{
+           font-size: 16px;
+            
+            
+        }
+        .text{
+            margin: 1rem;
+            line-height: 1.2;
+        }
+        h3{
+            margin-bottom: 1.5rem;
+        }
+        .attribution{
+            display: none;
+        }
+        
+    }
